@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>{{TITLE}}</title>
+    <meta name="description" content="{{DESCRIPTION}}" />
+    <meta name="keywords" content="{{KEYWORDS}}" />
+    <meta name="theme-color" content="#050608" />
+    <meta name="robots" content="index, follow" />
+    <meta name="geo.region" content="BR-SP" />
+    <meta name="geo.placename" content="Indianópolis, São Paulo" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="{{SITE_NAME}}" />
+    <meta property="og:title" content="{{TITLE}}" />
+    <meta property="og:description" content="{{DESCRIPTION}}" />
+    <meta property="og:image" content="{{OG_IMAGE}}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{TITLE}}" />
+    <meta name="twitter:description" content="{{DESCRIPTION}}" />
+    <meta name="twitter:image" content="{{OG_IMAGE}}" />
+    {{CANONICAL}}
+
+    <link rel="preload" as="image" type="image/webp" href="/images/hero/hero-car-wash.webp"
+      imagesrcset="/images/hero/hero-car-wash-sm.webp 1080w, /images/hero/hero-car-wash.webp 1920w" imagesizes="100vw" />
+
+    <script type="application/ld+json">{{JSON_LD}}</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding:2rem;color:#fff;background:#050608;font-family:sans-serif">
+        Alemão Lava Rápido e Estética Automotiva — Av. Jamaris, 40 - Indianópolis, São Paulo - SP. Telefone/WhatsApp: (11) 95495-5448.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

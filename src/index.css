@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #050608;
+  --color-ink-2: #101216;
+  --color-ink-3: #171a20;
+  --color-line: rgb(255 255 255 / 0.08);
+  --color-electric: #087bff;
+  --color-royal: #1246c5;
+  --color-sun: #ffd600;
+  --color-mist: #a7adb8;
+
+  --font-display: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --font-sans: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-shine: shine 6s var(--ease-out-expo) infinite;
+  --animate-pulse-ring: pulse-ring 2.4s cubic-bezier(0.2, 0.6, 0.4, 1) infinite;
+
+  @keyframes shine {
+    0%, 55% { transform: translateX(-120%) skewX(-18deg); }
+    100% { transform: translateX(260%) skewX(-18deg); }
+  }
+  @keyframes pulse-ring {
+    0% { transform: scale(1); opacity: 0.55; }
+    100% { transform: scale(1.75); opacity: 0; }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  body {
+    @apply bg-ink font-sans text-white antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: var(--color-electric); color: #fff; }
+  :focus-visible {
+    outline: 2px solid var(--color-electric);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  /* Rótulo de seção: "01 — Serviços" */
+  .eyebrow {
+    @apply flex items-center gap-3 font-display text-[0.8rem] font-semibold tracking-[0.32em] text-electric uppercase;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply h-px w-8 bg-electric shadow-[0_0_12px_var(--color-electric)];
+  }
+  .display {
+    @apply font-display leading-[0.9] font-bold tracking-[0.01em] uppercase;
+  }
+  /* Faixa de luz LED — assinatura visual da marca */
+  .light-bar {
+    background: linear-gradient(90deg, transparent, var(--color-electric) 30%, #9cd0ff 50%, var(--color-electric) 70%, transparent);
+    box-shadow: 0 0 18px 1px rgb(8 123 255 / 0.65), 0 0 60px 4px rgb(8 123 255 / 0.25);
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.06;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
