@@ -29,9 +29,13 @@ Veja `revisao/imagens-ilustrativas-e-alternativas.jpg`.
 - [ ] **Abertura (Ferrari com espuma e luz azul):** de onde veio? Se foi gerada por IA pelo próprio cliente, confirmar que a ferramenta permite uso comercial. A imagem também mostra o emblema da Ferrari.
   - Alternativa segura já preparada (Unsplash, uso comercial livre): `/images/alternativas/hero-alternativa-estudio`. Para trocar, altere `heroImage.src` e `heroImage.alt`.
   - Se a alternativa for usada na abertura, troque também a foto de Cristalização pela reserva `/images/alternativas/cristalizacao-alternativa`, para não repetir imagem.
-- [ ] **Interior (banco de couro), usado em Limpeza interna e Higienização:** mesma pergunta sobre a origem.
-  - Melhor alternativa: **fotografar um serviço real no próprio Alemão.** Não há risco de direitos autorais e a foto é mais autêntica.
-- [x] ~~Polimento (dois Porsches em estúdio)~~: **já retirada**, porque parecia foto de outro estúdio de estética. Foi substituída por uma foto do Unsplash (uso comercial livre). O arquivo antigo está em `revisao/imagens-retiradas/` e não é publicado.
+- [ ] **Higienização (banco de couro):** mesma pergunta sobre a origem.
+- [ ] **Novas fotos dos cards (enviadas pelo cliente em dez/2026):**
+  - **Lavagem (BMW com espuma):** a placa original exibia a marca **"CARISMATIC"**, o que indica que a foto é de outro estúdio de estética. A placa foi trocada por uma placa lisa, mas isso **não resolve os direitos autorais**: é preciso autorização do autor ou trocar por foto própria/licenciada.
+  - **Limpeza interna (profissional com pincel):** veio de uma captura do Google Imagens; o site de origem é desconhecido. Confirmar a licença.
+  - **Polimento (politriz em carro azul):** origem desconhecida. Confirmar a licença.
+  - Alternativa mais segura para as três: **fotografar os serviços reais no próprio Alemão.**
+- [x] ~~Polimento (dois Porsches em estúdio)~~: retirada anteriormente por risco de direitos autorais (arquivo em `revisao/imagens-retiradas/`, não publicado).
 
 ## 3. Logo
 - [ ] Frase curva dentro do selo: **"lavagens e estética automotiva"** (plural, como lido no logo original). Está correto?

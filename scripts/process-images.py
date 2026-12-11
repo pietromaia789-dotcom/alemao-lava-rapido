@@ -51,15 +51,23 @@ for name, (f, box) in real.items():
 # --- Ilustrativas ---
 save(grade(load(os.path.join(SRC, '3.webp')), 1.04, 1.02, False), 'hero', 'hero-car-wash', small=1080)
 i1 = load(os.path.join(SRC, '1.webp'))
-save(grade(i1, 1.03, 1.0, False), 'services', 'limpeza-interna')
 save(grade(i1.crop((230, 330, 870, 810)), 1.03, 1.0, False), 'services', 'higienizacao')
-# polimento: imagem do cliente (2.webp) retirada por risco de direitos autorais; substituída por foto Unsplash
-save(load(os.path.join(UN, '1612825173281-9a193378527e.jpg')), 'services', 'polimento', maxw=1400)
+
+# --- Fotos enviadas pelo cliente para os cards de Lavagem, Limpeza interna e Polimento ---
+import subprocess, tempfile
+# Lavagem: BMW com espuma (16.webp). Placa com logotipo trocada por placa lisa (scripts/placa-lisa.py).
+with tempfile.TemporaryDirectory() as tmp:
+    master = os.path.join(tmp, 'bmw-placa-lisa.png')
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'placa-lisa.py'), os.path.join(SRC, '16.webp'), master], check=True)
+    save(load(master).crop((0, 300, 1125, 1800)), 'services', 'lavagem-espuma-bmw-estudio', maxw=1400)
+# Limpeza interna (17.webp): recorte remove a moldura e os botões da captura de tela do Google Imagens
+save(load(os.path.join(SRC, '17.webp')).crop((0, 6, 1090, 668)), 'services', 'limpeza-interna-bancos-pincel', maxw=1400)
+# Polimento (15.webp): politriz em carro azul-escuro
+save(load(os.path.join(SRC, '15.webp')), 'services', 'polimento-politriz-carro-azul', maxw=1400)
 
 # --- Alternativas seguras (Unsplash), prontas para troca se o cliente não comprovar a origem ---
 save(load(os.path.join(UN, '1626668893632-6f3a4466d22f.jpg')), 'alternativas', 'hero-alternativa-estudio', small=1080)
 save(load(os.path.join(UN, '1617814076367-b759c7d7e738.jpg')), 'alternativas', 'cristalizacao-alternativa', maxw=1400)
-save(load(os.path.join(UN, '1520340356584-f9917d1eea6f.jpg')), 'services', 'lavagem', maxw=1400)
 save(load(os.path.join(UN, '1626668893632-6f3a4466d22f.jpg')), 'services', 'cristalizacao', maxw=1400)
 save(load(os.path.join(UN, '1607860108855-64acf2078ed9.jpg')), 'services', 'estetica-automotiva', maxw=1400)
 

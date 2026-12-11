@@ -42,6 +42,8 @@ export interface ServiceItem {
   icon: 'droplets' | 'armchair' | 'spray' | 'sparkles' | 'gem' | 'shield'
   image: string
   imageAlt: string
+  /** Ponto focal do enquadramento (CSS object-position). Padrão: '50% 50%' */
+  imagePosition?: string
   /** Fotos ilustrativas não são de veículos atendidos */
   illustrative: boolean
   /** ⚠️ false = serviço ainda não confirmado pelo proprietário */
@@ -154,22 +156,24 @@ export const services: ServiceItem[] = [
     title: 'Lavagem automotiva',
     description: 'Limpeza externa cuidadosa da carroceria, rodas e vidros, respeitando cada superfície do veículo.',
     icon: 'droplets',
-    image: '/images/services/lavagem',
-    imageAlt: 'Lavagem de veículo esportivo com jato de água (imagem ilustrativa)',
+    image: '/images/services/lavagem-espuma-bmw-estudio',
+    imageAlt: 'BMW coberto de espuma recebendo lavagem em estúdio escuro (imagem ilustrativa)',
+    imagePosition: '50% 46%',
     illustrative: true,
     confirmed: false,
-    source: { rights: 'licenca-livre', origin: 'Unsplash — https://images.unsplash.com/photo-1520340356584-f9917d1eea6f' },
+    source: { rights: 'origem-a-confirmar', origin: 'Enviada pelo cliente; aparenta ser foto de outro estúdio (placa com a marca "CARISMATIC", trocada por placa lisa)' },
   },
   {
     id: 'limpeza-interna',
     title: 'Limpeza interna',
     description: 'Atenção aos detalhes do habitáculo: bancos, painel, tapetes e acabamentos.',
     icon: 'armchair',
-    image: '/images/services/limpeza-interna',
-    imageAlt: 'Limpeza de banco de couro com escova (imagem ilustrativa)',
+    image: '/images/services/limpeza-interna-bancos-pincel',
+    imageAlt: 'Profissional limpando o interior de um carro com pincel (imagem ilustrativa)',
+    imagePosition: '62% 50%',
     illustrative: true,
     confirmed: false,
-    source: { rights: 'origem-a-confirmar', origin: 'Enviada pelo cliente (referência 1); origem desconhecida, aparenta ser IA' },
+    source: { rights: 'origem-a-confirmar', origin: 'Enviada pelo cliente (captura do Google Imagens); site de origem desconhecido' },
   },
   {
     id: 'higienizacao',
@@ -187,11 +191,12 @@ export const services: ServiceItem[] = [
     title: 'Polimento',
     description: 'Realce do brilho e da profundidade da pintura, valorizando a aparência do carro.',
     icon: 'sparkles',
-    image: '/images/services/polimento',
-    imageAlt: 'Esportivo laranja com pintura brilhante em garagem escura (imagem ilustrativa)',
+    image: '/images/services/polimento-politriz-carro-azul',
+    imageAlt: 'Profissional aplicando politriz na lataria de um carro azul-escuro (imagem ilustrativa)',
+    imagePosition: '50% 55%',
     illustrative: true,
     confirmed: false,
-    source: { rights: 'licenca-livre', origin: 'Unsplash — https://images.unsplash.com/photo-1612825173281-9a193378527e' },
+    source: { rights: 'origem-a-confirmar', origin: 'Enviada pelo cliente; origem desconhecida, aparenta ser IA' },
   },
   {
     id: 'cristalizacao',

@@ -41,6 +41,7 @@ function ServiceCard({ s, index }: { s: ServiceItem; index: number }) {
             sizes={wide ? '(min-width: 1024px) 66vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw'}
             className="block h-full w-full"
             imgClassName="h-full w-full object-cover opacity-75 transition-opacity duration-700 group-hover:opacity-95"
+            style={s.imagePosition ? { objectPosition: s.imagePosition } : undefined}
           />
         </m.div>
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/5" />

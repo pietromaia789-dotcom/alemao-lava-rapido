@@ -43,8 +43,11 @@ Para regenerar: `python3 scripts/process-images.py <pasta_originais> <pasta_unsp
 |---|---|---|
 | `gallery/` | Ferrari 296 (2), Porsche 911 (2), Boxster, Cayenne, Urus, BMW X3, Mercedes GLB | **Fotos reais** do estabelecimento (Google Maps). Recortadas para remover a interface; placa da BMW desfocada. |
 | `hero/` | Esportivo com espuma e luz azul | Ilustrativa (fornecida pelo cliente) |
-| `services/limpeza-interna`, `higienizacao` | Interior em couro | Ilustrativas (fornecidas pelo cliente) — **origem a confirmar** |
-| `services/lavagem`, `polimento`, `cristalizacao`, `estetica-automotiva` | Jato de água; esportivo em garagem; carro em estúdio; espuma | Ilustrativas — Unsplash (licença Unsplash, uso comercial livre) |
+| `services/lavagem-espuma-bmw-estudio` | BMW com espuma em estúdio (placa original trocada por placa lisa — `scripts/placa-lisa.py`) | Ilustrativa (fornecida pelo cliente) — **origem a confirmar** |
+| `services/limpeza-interna-bancos-pincel` | Limpeza do interior com pincel | Ilustrativa (fornecida pelo cliente, captura do Google Imagens) — **origem a confirmar** |
+| `services/polimento-politriz-carro-azul` | Politriz em carro azul-escuro | Ilustrativa (fornecida pelo cliente) — **origem a confirmar** |
+| `services/higienizacao` | Banco de couro | Ilustrativa (fornecida pelo cliente) — **origem a confirmar** |
+| `services/cristalizacao`, `estetica-automotiva` | Carro em estúdio; lavagem com espuma | Ilustrativas — Unsplash (licença Unsplash, uso comercial livre) |
 | `alternativas/` | Opções seguras (Unsplash) para a abertura e reserva para Cristalização | Não usadas por enquanto |
 | `logo/` | `logo-alemao.png` (versão refinada), `logo-alemao-original.png` | Selo original do cliente |
 | `branding/social-share.jpg` | Imagem 1200×630 para compartilhamento | Gerada a partir da hero |
